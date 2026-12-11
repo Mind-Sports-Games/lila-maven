@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project 
+xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <modelVersion>4.0.0</modelVersion>
+    <name>mindmeld-strategygames_3</name>
+    <groupId>org.playstrategy</groupId>
+    <artifactId>mindmeld-strategygames_3</artifactId>
+    <packaging>jar</packaging>
+    <description>Binds strategygames games to UCI engines through mindmeld</description>
+    <version>0.1.0</version>
+    <url>https://github.com/Mind-Sports-Games/mindmeld</url>
+    <licenses>
+        <license>
+            <name>MIT License</name>
+            <url>https://spdx.org/licenses/MIT.html</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
+    <scm>
+        <connection>scm:git:git://github.com/Mind-Sports-Games/mindmeld.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com:Mind-Sports-Games/mindmeld.git</developerConnection>
+        <url>https://github.com/Mind-Sports-Games/mindmeld</url>
+    </scm>
+    <developers>
+        <developer>
+            <id>lakinwecker</id>
+            <name>Lakin Wecker</name>
+            <url>https://github.com/lakinwecker</url>
+            <email></email>
+        </developer>
+    </developers>
+    <dependencies>
+        <dependency>
+            <groupId>org.playstrategy</groupId>
+            <artifactId>strategygames_3</artifactId>
+            <version>10.2.1-s3-ps21</version>
+        </dependency>
+        <dependency>
+            <groupId>org.scala-lang</groupId>
+            <artifactId>scala3-library_3</artifactId>
+            <version>3.7.4</version>
+        </dependency>
+        <dependency>
+            <groupId>org.playstrategy</groupId>
+            <artifactId>mindmeld_3</artifactId>
+            <version>0.1.0</version>
+        </dependency>
+    </dependencies>
+</project>
